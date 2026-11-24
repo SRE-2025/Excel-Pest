@@ -909,7 +909,7 @@ def img_slot(kind, emo, label, filename, alt, spec, ratio="ratio-wide", page="",
 def business_schema():
     node = {
         "@context": "https://schema.org",
-        "@type": "PestControlService",
+        "@type": "LocalBusiness",
         "@id": BIZ["domain"] + "/#business",
         "name": BIZ["name"],
         "legalName": BIZ["legal"],
@@ -957,7 +957,7 @@ def service_schema(s):
         "serviceType": s["nav"],
         "name": s["h1"],
         "url": BIZ["domain"] + "/services/" + s["slug"] + ".html",
-        "provider": {"@type": "PestControlService", "@id": BIZ["domain"] + "/#business", "name": BIZ["name"]},
+        "provider": {"@type": "LocalBusiness", "@id": BIZ["domain"] + "/#business", "name": BIZ["name"]},
         "areaServed": [{"@type": "City", "name": c} for c in ALL_CITIES],
     }
 
@@ -1205,7 +1205,7 @@ def render_location(l):
         "@context": "https://schema.org", "@type": "Service", "serviceType": "Pest Control",
         "name": "Pest Control in " + l["city"] + ", TX",
         "url": canonical,
-        "provider": {"@type": "PestControlService", "@id": BIZ["domain"] + "/#business", "name": BIZ["name"]},
+        "provider": {"@type": "LocalBusiness", "@id": BIZ["domain"] + "/#business", "name": BIZ["name"]},
         "areaServed": {"@type": "City", "name": l["city"], "containedInPlace": {"@type": "AdministrativeArea", "name": l["county"]}},
     }
     schema = [business_schema(), loc_service, breadcrumb_schema(crumbs)]

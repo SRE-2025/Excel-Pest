@@ -1,6 +1,6 @@
 # Excel Pest: qualified-traffic growth plan
 
-Updated 2026-11-16. Owner: Jason / Excel office. Implementation: Codex.
+Updated 2026-11-24. Owner: Jason / Excel office. Implementation: Codex.
 
 ## Scope and success criteria
 
@@ -173,6 +173,29 @@ Its conclusions are leads to verify, not independent evidence of live indexation
   not proven by a file in the repo.
 
 ## Change log
+
+- 2026-11-24. All 57 live sitemap pages used the undefined Schema.org type
+  `PestControlService`. Checked the current Schema.org vocabulary and replaced
+  that type with `LocalBusiness` in the business entity and the service-provider
+  references. The existing service descriptions identify the pest services.
+  A comparison against the previous commit confirmed this is the only change
+  in generated HTML.
+- All generated schema types now exist in the current Schema.org vocabulary.
+  Both root and preview builds passed the existing checks for 82 HTML pages,
+  links, metadata, and service scope. Contact tests passed, including live
+  mobile and desktop button tracking with analytics intercepted. The eight
+  existing guides and Claude's publishing routine were reviewed.
+- Before deployment, all 57 sitemap pages returned 200 with their expected
+  canonical and allowed indexing. The repaired rodent URL remained available,
+  and an unknown path returned 404. Next, verify the corrected business type
+  on production and preview after deployment. With Search Console access,
+  inspect the homepage and a service page after recrawling. Account metrics
+  remain unavailable through the current connections, so traffic and booking
+  outcomes remain unmeasured.
+- References for this correction are the
+  [Schema.org vocabulary](https://schema.org/version/latest/schemaorg-current-https.jsonld),
+  [LocalBusiness definition](https://schema.org/LocalBusiness), and
+  [Google's local business guidance](https://developers.google.com/search/docs/appearance/structured-data/local-business).
 
 - 2026-11-16. On all 12 live service pages, five estimate buttons opened
   the form with an empty service field. Only the estimate-planning link
