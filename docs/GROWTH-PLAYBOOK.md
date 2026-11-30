@@ -1,6 +1,6 @@
 # Excel Pest: qualified-traffic growth plan
 
-Updated 2026-11-24. Owner: Jason / Excel office. Implementation: Codex.
+Updated 2026-11-30. Owner: Jason / Excel office. Implementation: Codex.
 
 ## Scope and success criteria
 
@@ -173,6 +173,27 @@ Its conclusions are leads to verify, not independent evidence of live indexation
   not proven by a file in the repo.
 
 ## Change log
+
+- 2026-11-30. The active branch was clean and matched the fetched remote.
+  The latest preview deployment succeeded. All 57 production sitemap pages
+  returned 200 with their expected canonical, allowed indexing, and HTML
+  attributes matching the branch. The corrected LocalBusiness markup is live
+  throughout those pages. Preview home, contact, and wildlife pages also passed.
+  The prior rodent URL repair and genuine 404 response remain working.
+- Existing checks passed for 82 HTML pages, internal links, 18 distinct service
+  images, and advertised service scope. Live tracking scripts match the tested
+  source. Simulated form tests and browser checks of mobile, desktop, keyboard,
+  and preview event handling passed with external analytics intercepted.
+  These checks establish behavior in the page. Account receipt and actual
+  customer outcomes still require Google and office records.
+- Reviewed the same eight guides and Claude's documented publishing schedule.
+  No new website change was warranted by this review. Google analytics,
+  Search Console, and Business Profile data remain unavailable through the
+  current connections. The next action is to connect the existing properties,
+  inspect the homepage and one service page after recrawling, and compare
+  the last 28 days of Search Console page/query data with the prior 28 days
+  to choose the next existing page to improve. The office can separately
+  classify inquiries and bookings from its records.
 
 - 2026-11-24. All 57 live sitemap pages used the undefined Schema.org type
   `PestControlService`. Checked the current Schema.org vocabulary and replaced
