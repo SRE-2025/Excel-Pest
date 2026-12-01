@@ -1,5 +1,145 @@
 [
   {
+    "source": "/spider-control",
+    "target": "/services/spider-control.html",
+    "status": "301"
+  },
+  {
+    "source": "/spider-control/",
+    "target": "/services/spider-control.html",
+    "status": "301"
+  },
+  {
+    "source": "/cricket-control",
+    "target": "/services/cricket-control.html",
+    "status": "301"
+  },
+  {
+    "source": "/cricket-control/",
+    "target": "/services/cricket-control.html",
+    "status": "301"
+  },
+  {
+    "source": "/cockroach-control",
+    "target": "/services/cockroach-control.html",
+    "status": "301"
+  },
+  {
+    "source": "/cockroach-control/",
+    "target": "/services/cockroach-control.html",
+    "status": "301"
+  },
+  {
+    "source": "/rodent-exclusion",
+    "target": "/services/rodent-exclusion.html",
+    "status": "301"
+  },
+  {
+    "source": "/rodent-exclusion/",
+    "target": "/services/rodent-exclusion.html",
+    "status": "301"
+  },
+  {
+    "source": "/misting-systems",
+    "target": "/services/mosquito-misting.html",
+    "status": "301"
+  },
+  {
+    "source": "/misting-systems/",
+    "target": "/services/mosquito-misting.html",
+    "status": "301"
+  },
+  {
+    "source": "/faqs",
+    "target": "/faq.html",
+    "status": "301"
+  },
+  {
+    "source": "/faqs/",
+    "target": "/faq.html",
+    "status": "301"
+  },
+  {
+    "source": "/insect-control",
+    "target": "/services/pest-control.html",
+    "status": "301"
+  },
+  {
+    "source": "/insect-control/",
+    "target": "/services/pest-control.html",
+    "status": "301"
+  },
+  {
+    "source": "/contact/pest-control-services-service-area/point-venture-tx",
+    "target": "/locations/point-venture.html",
+    "status": "301"
+  },
+  {
+    "source": "/contact/pest-control-services-service-area/point-venture-tx/",
+    "target": "/locations/point-venture.html",
+    "status": "301"
+  },
+  {
+    "source": "/contact/pest-control-services-service-area/austin-tx",
+    "target": "/locations/austin.html",
+    "status": "301"
+  },
+  {
+    "source": "/contact/pest-control-services-service-area/austin-tx/",
+    "target": "/locations/austin.html",
+    "status": "301"
+  },
+  {
+    "source": "/contact/pest-control-services-service-area/bear-creek-tx",
+    "target": "/locations/bear-creek.html",
+    "status": "301"
+  },
+  {
+    "source": "/contact/pest-control-services-service-area/bear-creek-tx/",
+    "target": "/locations/bear-creek.html",
+    "status": "301"
+  },
+  {
+    "source": "/contact/pest-control-services-service-area/canyon-lake-tx",
+    "target": "/locations/canyon-lake.html",
+    "status": "301"
+  },
+  {
+    "source": "/contact/pest-control-services-service-area/canyon-lake-tx/",
+    "target": "/locations/canyon-lake.html",
+    "status": "301"
+  },
+  {
+    "source": "/contact/pest-control-services-service-area/johnson-city-tx",
+    "target": "/locations/johnson-city.html",
+    "status": "301"
+  },
+  {
+    "source": "/contact/pest-control-services-service-area/johnson-city-tx/",
+    "target": "/locations/johnson-city.html",
+    "status": "301"
+  },
+  {
+    "source": "/contact/pest-control-services-service-area/dripping-springs-tx",
+    "target": "/locations/dripping-springs.html",
+    "status": "301"
+  },
+  {
+    "source": "/contact/pest-control-services-service-area/dripping-springs-tx/",
+    "target": "/locations/dripping-springs.html",
+    "status": "301"
+  },
+  {
+    "source": "/contact/pest-control-services-service-area/buda-tx",
+    "target": "/locations/buda.html",
+    "status": "301"
+  },
+  {
+    "source": "/contact/pest-control-services-service-area/buda-tx/",
+    "target": "/locations/buda.html",
+    "status": "301"
+  },
+  {
     "source": "/ant-control",
     "target": "/services/ant-control.html",
     "status": "301"

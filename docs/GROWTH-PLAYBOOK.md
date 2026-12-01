@@ -1,6 +1,6 @@
 # Excel Pest: qualified-traffic growth plan
 
-Updated 2026-11-30. Owner: Jason / Excel office. Implementation: Codex.
+Updated 2026-12-01. Owner: Jason / Excel office. Implementation: Codex.
 
 ## Scope and success criteria
 
@@ -13,8 +13,9 @@ guarantees or location-specific experience.
 
 Primary outcome: qualified inquiries and booked work, not raw visits. Analytics
 clicks are not completed phone calls. A successful form-backend response is not
-proof an email was read or a job booked. No baseline or growth percentage is
-available without the account data; leave those fields unknown.
+proof an email was read or a job booked. Search Console access and an initial
+search baseline were established on December 1. Keep account reports outside
+this public repository. Booking outcomes and conversion growth remain unknown.
 
 ## Six workstreams
 
@@ -25,7 +26,7 @@ available without the account data; leave those fields unknown.
 | Service conversion | All 12 service pages explain estimate factors, what to tell the office and scope questions; service-selection links; smaller right-hand image layout | Owner confirms any actual warranty or response-time promise before adding it |
 | Seasonal content | `/insights/central-texas-pest-calendar.html`: 12-month prevention checklist | Review seasonally; weather-dependent, not a guaranteed infestation forecast |
 | Local authority | Four researched outreach opportunities and draft below | Owner approves contacts/membership costs; nothing sent or purchased |
-| Measurement | Production-only phone, text, email, estimate-click, form-start, confirmed-form and fallback events | GA4 access to verify event receipt and key-event settings; Search Console baseline |
+| Measurement | Production-only contact and form events; Search Console verified and stable sitemap submitted | Compare Search Console periods; verify GA4 event receipt and key-event settings |
 
 ## 1. Office review and Google profile workflow
 
@@ -134,8 +135,8 @@ booked jobs. No ad campaign or budget is authorized by this plan.
 
 | Weekly metric | Baseline | Source |
 | --- | --- | --- |
-| Organic clicks and impressions by page/query | Unknown | Search Console, last 28 vs previous 28 days |
-| Indexed canonical URLs / sitemap errors | Unknown | Search Console Page indexing |
+| Organic clicks and impressions by page/query | Initial November 2–29 baseline saved privately December 1 | Search Console; compare with preceding and subsequent equal periods |
+| Indexed canonical URLs / sitemap errors | Initial report reviewed; stable sitemap accepted | Search Console Page indexing; distinguish old redirects/exclusions from failures |
 | Organic sessions and landing pages | Unknown | GA4 |
 | Phone clicks and accepted forms | Unknown | GA4, separate channels |
 | Qualified inquiries / jobs booked | Unknown | Office log, aggregate counts only |
@@ -173,6 +174,46 @@ Its conclusions are leads to verify, not independent evidence of live indexation
   not proven by a file in the repo.
 
 ## Change log
+
+- 2026-12-01: Three parallel reviews covered search opportunities, technical
+  faults, and content/conversion. Fetched the active branch before editing;
+  no incoming changes conflicted. Improved the homepage's Buda title/heading,
+  the existing mosquito service's local intent and practical decision guidance,
+  and estimate-planning content on Buda, Kyle and San Marcos pages. City service
+  links now name their destinations. The existing seven-signs rat guide now
+  actually explains seven signs, with authoritative references and clearer
+  removal/exclusion links. No duplicate article or unsupported service added.
+- Repaired the expanded mobile navigation: all services and Contact can be
+  reached by scrolling inside the menu, including short phone/tablet screens.
+- Search Console exposed old addresses still returning 404. Added directory
+  redirect pages for seven former service/FAQ paths and seven former city paths,
+  each with a verified equivalent destination. These use the existing immediate
+  refresh/browser redirect and canonical pattern. Exact HTTP 301 rules are
+  prepared in `infra/amplify-redirects.json`; those require comparison and merge
+  with the active hosting-console rules and are not activated by this commit.
+  Unrelated retired lawn pages and old articles without an equivalent stay out
+  of this repair. Do not claim all indexing exclusions have been resolved.
+- Connected the approved management account to the production URL-prefix
+  Search Console property. Google automatically verified ownership using the
+  existing Analytics installation. Submitted the stable `/sitemap.xml` address;
+  Google reported Success and 57 discovered pages on December 1. Preserve the
+  existing Analytics verification code. No DNS change was needed.
+- The initial real search report supports Buda as a near-term priority. A prior
+  third-party November 1 snapshot helped identify the mosquito page, but it is
+  not a current ranking or actual-traffic baseline. The private working evidence
+  is `../seo-qa/search-console-baseline-2026-12-01.json` outside the repository.
+  Do not publish raw account exports, emails, or client conversion data here.
+- Production and preview builds pass checks for 96 HTML files, 57 sitemap URLs,
+  internal links, structured data, service scope and 18 distinct responsive
+  images. Contact-event and simulated-form checks pass without sending leads
+  or analytics. Browser QA passed six changed routes at 320, 390 and 1440 pixels,
+  including expanded-menu scrolling and Contact navigation on both phone sizes.
+- Next: compare equal Search Console periods and map Buda/ant/scorpion queries
+  to landing pages. Review discovered/crawled exclusions individually, and
+  repair only legacy URLs with a meaningful equivalent. Keep intentional
+  redirects, noindex pages and canonical alternatives out of error totals.
+  GA4 event receipt, Business Profile administration and booked jobs remain
+  separate checks; no ranking gain or booked-work gain is claimed today.
 
 - 2026-11-30. The active branch was clean and matched the fetched remote.
   The latest preview deployment succeeded. All 57 production sitemap pages

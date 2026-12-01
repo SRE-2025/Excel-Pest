@@ -17,6 +17,7 @@ import json
 import os
 import re
 from growth import LIBRARY, library_body, service_support, calendar_html
+from legacy_routes import LEGACY_DIRECTORY_REDIRECTS
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
@@ -142,7 +143,7 @@ SERVICES = [
         "slug": "rodent-removal", "nav": "Rodent Removal", "icon": "🐀",
         "h1": "Rodent Removal in Central Texas",
         "title": "Rodent Removal in Buda, TX | Rats & Mice | Excel Pest",
-        "desc": "Fast rat and mouse removal from Central Texas attics and walls — then we seal them out. Water-based, by licensed technicians. Call (512) 291-5900.",
+        "desc": "Rat and mouse removal for Buda and Central Texas homes. Discuss attic activity, entry points and exclusion with Excel Pest. Request a free estimate.",
         "lead": "Scratching in the attic at night, droppings in the pantry, chewed wiring — rats and mice do real damage fast, and they breed even faster. We remove the rodents inside now, then seal the gaps so it doesn't repeat.",
         "treats": ["Roof rats & house mice", "Attic & wall-void activity", "Droppings & gnaw marks", "Chewed wiring (a fire risk)"],
         "sections": [
@@ -178,15 +179,16 @@ SERVICES = [
         "related": ["rodent-removal", "rodent-exclusion", "pest-control"],
     },
     {
-        "slug": "mosquito-misting", "nav": "Mosquito Misting Systems", "icon": "🦟",
-        "h1": "Mosquito Control & Misting Systems",
-        "title": "Mosquito Control & Misting Systems | Excel Pest",
-        "desc": "Take back the backyard — mosquito control and automated misting systems for Central Texas homes. Water-based, family-focused. Call (512) 291-5900.",
-        "lead": "Central Texas humidity and standing water turn a backyard into a mosquito nursery from spring through the first cold snap. We control the mosquitoes you have and install misting systems that keep the yard usable all season.",
+        "slug": "mosquito-misting", "nav": "Mosquito Control & Misting", "icon": "🦟",
+        "h1": "Mosquito Control & Misting Systems in Buda",
+        "title": "Mosquito Control in Buda & Central Texas | Excel Pest",
+        "desc": "Mosquito control and misting systems for Buda and Central Texas homes. Discuss backyard conditions, installation and upkeep. Request a free estimate.",
+        "lead": "Excel Pest provides mosquito control and misting system installation for homes in Buda, Kyle and Central Texas. Tell us where mosquitoes interrupt your outdoor time, whether water collects after rain, and whether your property already has a misting system.",
         "treats": ["Backyard & patio mosquitoes", "Standing-water breeding sites", "Automated misting systems", "Seasonal recurring control"],
         "sections": [
-            ("Treat the source, not just the swarm", "<p>Lasting mosquito control starts with the breeding sites — the low spots, drains, and containers that hold water after our heavy Hill Country rains. We treat harborage and, where you want hands-off protection, install a misting system tuned to your landscaping.</p>"),
-            ("Made for how Texans live outside", "<p>Patios, pools and outdoor kitchens are the whole point of a Central Texas yard. A misting system runs on a schedule you control, so the space is ready when you are — without you thinking about it.</p>"),
+            ("Choosing mosquito control for your yard", '<p>We offer seasonal recurring mosquito control and automated misting system installation. Describe your patio, play areas and other outdoor spaces so the office can discuss an assessment. Ask what the proposed service covers, how activity will be monitored and what follow-up may be needed.</p>'),
+            ("Before installing a misting system", '<p>A system uses nozzles to apply pesticide outdoors. Before choosing one, ask which areas it will cover, what product it uses, and what installation, refill and maintenance costs the estimate includes. Tell the technician about pets, food preparation areas, pools and ponds. Follow the product label and equipment instructions for operation and re-entry.</p>'),
+            ("Keep checking water around the property", '<p>Once a week, empty and scrub containers that hold water, including plant saucers, buckets and birdbaths. Repair damaged door and window screens. Continue checking for breeding sites alongside any treatment. See our <a href="/insights/reduce-mosquitoes-central-texas-backyard.html">backyard mosquito prevention guide</a> for more places to look.</p><p>Read the CDC\'s <a href="https://www.cdc.gov/mosquitoes/mosquito-control/mosquito-control-at-home.html">home mosquito prevention guidance</a> for water management, screens and product-label precautions.</p>'),
         ],
         "related": ["pest-control", "lawn-pest-control", "wildlife-live-trapping"],
     },
@@ -303,9 +305,10 @@ SERVICE_FAQS = {
         ("Will they come back?", "Not through the same opening — we repair and seal the entry points as part of the job."),
     ],
     "mosquito-misting": [
-        ("How does a misting system work?", "It runs on a schedule you control, releasing a fine treatment around your landscaping to knock down mosquitoes before they gather."),
-        ("Do I still need to deal with standing water?", "Reducing standing water helps, and we treat breeding sites as part of control — the misting system handles the rest."),
-        ("What about my yard and pets with a misting system?", "We use water-based products and tune the system to your landscaping, and we'll walk you through anything to know for pets."),
+        ("How does a misting system work?", "Connected nozzles apply a fine pesticide mist outdoors using a timer or manual controls. Placement, application and operation must follow the pesticide label and equipment instructions."),
+        ("Do I still need to deal with standing water?", 'Yes. Check water-holding containers every week, empty and scrub them, and keep drainage clear. Continue these steps alongside treatment. See our <a href="/insights/reduce-mosquitoes-central-texas-backyard.html">backyard mosquito guide</a>.'),
+        ("What should I ask about pets and outdoor areas?", "Ask for the product label and preparation and re-entry instructions. Tell the technician about pets, pools, ponds and eating areas so these are considered in placement and operation."),
+        ("Can I request mosquito service without installing a system?", "Yes. We also offer seasonal recurring mosquito control. Tell the office about the activity and outdoor spaces you want assessed so you can compare the options for your property."),
     ],
     "lawn-pest-control": [
         ("How do I know if it's bugs or drought killing my lawn?", "Spreading brown patches, spongy turf, or moths lifting off at dusk usually mean chinch bugs, grubs or armyworms — we diagnose the real cause before treating."),
@@ -382,18 +385,24 @@ LOCATIONS = [
         "lead": "Buda is home base. Our office and crews work out of 175 Warehouse Drive, and we have treated homes here since long before the subdivisions filled in. As Buda has grown from a small Hays County town into one of the fastest-growing suburbs in Texas, the pest pressure has grown with it.",
         "angle": "New construction on old ranch land pushes scorpions, ants and rodents straight into fresh neighborhoods, while the older homes near downtown and Plum Creek have their own established pest trails. We know both, because this is where we live and work.",
         "nearby": ["kyle", "manchaca", "san-marcos"],
+        "planning_heading": "Start with what you are seeing at your Buda home",
+        "planning_html": '<p>Excel Pest is based at 175 Warehouse Drive, Ste A, Buda, TX 78610. When you request an estimate, describe where the activity occurs, when it began and any treatment you have already tried.</p><ul><li>For recurring insects inside or around the house, explore <a href="/services/pest-control.html">general pest control</a>.</li><li>For rats or mice in an attic, wall or garage, compare <a href="/services/rodent-removal.html">rodent removal</a> and <a href="/services/rodent-exclusion.html">entry-point exclusion</a>.</li><li>For mosquitoes around a patio or yard, review <a href="/services/mosquito-misting.html">mosquito control and misting options</a>.</li><li>For raccoons, squirrels or opossums, see <a href="/services/wildlife-live-trapping.html">wildlife live trapping</a>.</li></ul><p>Include your address and any access concerns when you <a href="/contact.html">request an estimate from our Buda office</a>.</p>',
     },
     {
         "slug": "kyle", "city": "Kyle", "county": "Hays County",
         "lead": "Kyle has exploded from a quiet stop on I-35 into one of Central Texas's fastest-growing cities — and rapid new construction is a magnet for pests. Freshly cleared lots displace scorpions, ants and rodents into brand-new homes before the landscaping is even in.",
         "angle": "We treat both the new Plum Creek and Kensington-era subdivisions and the older homes around downtown Kyle, timing recurring service to the local calendar so families are covered through scorpion season and the fall move-indoors.",
         "nearby": ["buda", "san-marcos", "manchaca"],
+        "planning_heading": "Preparing for a pest estimate in Kyle",
+        "planning_html": '<p>Excel serves Kyle from its Buda office. A useful first message includes your address, the rooms or outdoor areas affected and whether the problem is new or recurring. If your home has a fenced yard or a locked side gate, mention how the technician can reach the affected area.</p><p>For indoor ant trails or roach sightings, tell us where you see them and any products already used. Review <a href="/services/ant-control.html">ant control</a> or <a href="/services/cockroach-control.html">cockroach control</a> for the relevant service details. For attic noises or gnaw marks, describe the time and location of the activity and ask about <a href="/services/rodent-removal.html">rat and mouse removal</a>.</p><p>For backyard mosquitoes, note any water-holding containers and whether you already have a system installed. Our <a href="/services/mosquito-misting.html">mosquito service page</a> explains the options and questions to ask before scheduling.</p>',
     },
     {
         "slug": "san-marcos", "city": "San Marcos", "county": "Hays County",
         "lead": "San Marcos pairs a spring-fed river and a major university with heat and humidity — a combination that keeps mosquitoes, roaches and rodents busy. Rental turnover near Texas State and riverside humidity make consistent pest control essential here.",
         "angle": "From family homes on the hills to rentals near the square and the river, we handle the roaches and mosquitoes the humidity feeds, the rodents that follow, and the scorpions that come with the surrounding limestone country.",
         "nearby": ["kyle", "wimberley", "buda"],
+        "planning_heading": "Planning service for a San Marcos home or rental",
+        "planning_html": '<p>For a San Marcos property, start with the exact address and the places where pests are active. Explain whether the issue affects one room, multiple units or outdoor areas. For a rental, identify the person who can authorize service and coordinate access so the office can discuss the next step.</p><p>Use the <a href="/insights/cockroaches-central-texas-kitchen.html">kitchen cockroach guide</a> to describe sightings near food storage or appliances. For rats or mice, report noises, droppings or visible entry damage and review <a href="/services/rodent-exclusion.html">rodent exclusion</a> alongside removal. Keep observations to areas you can access safely.</p><p>Backyard mosquito concerns can have several contributing sources. Check containers and drainage around the property and read our <a href="/insights/reduce-mosquitoes-central-texas-backyard.html">mosquito prevention checklist</a>. Ask the office which <a href="/services/mosquito-misting.html">mosquito service options</a> fit the areas you use.</p>',
     },
     {
         "slug": "dripping-springs", "city": "Dripping Springs", "county": "Hays County",
@@ -1137,7 +1146,7 @@ def render_location(l):
     svc_cards = "".join(
         """        <article class="card card--link dir-card">
           <h3>{name}</h3>
-          <a class="card__link" href="/services/{slug}.html">Learn more &rarr;</a>
+          <a class="card__link" href="/services/{slug}.html">{name} details &rarr;</a>
         </article>""".format(name=html.escape(SERVICE_BY_SLUG[sl]["nav"]), slug=sl)
         for sl in loc_service_slugs
     )
@@ -1198,6 +1207,8 @@ def render_location(l):
         license=BIZ["license"], ptel=BIZ["phone_tel"], phone=BIZ["phone"], nearby=nearby,
         sister_url=BIZ["sister_url"], sister=BIZ["sister_name"], svc_cards=svc_cards, loc_img=loc_img,
     )
+    if l.get("planning_html"):
+        body += '<section class="section"><div class="container prose"><h2>%s</h2>%s</div></section>' % (html.escape(l["planning_heading"]), l["planning_html"])
     body += '<section class="section"><div class="container prose"><h2>Plan ahead for your home in %s</h2><p>Use the <a href="/pest-library.html">pest library</a> to describe what you are seeing and the <a href="/insights/central-texas-pest-calendar.html">Central Texas prevention calendar</a> to check seasonal maintenance tasks.</p></div></section>' % html.escape(l["city"])
     body += cta_band(heading="Pest problem in " + l["city"] + "?", sub="Talk to the crew that has served the area since " + BIZ["founded"] + ".")
     # Location "Service" schema scoped to the city
@@ -1510,7 +1521,7 @@ def home():
     <div class="hero-scrim" aria-hidden="true"></div>
     <div class="container">
       <span class="eyebrow">The crew Buda has trusted since {founded}</span>
-      <h1>Family-owned pest control for Central Texas.</h1>
+      <h1>Family-owned pest control in Buda &amp; Central Texas.</h1>
       <p>Pest, rodent, wildlife and mosquito control by the same local crew since {founded} —
          water-based products chosen for your family and your four-legged family members.</p>
       <div class="hero__actions">
@@ -1609,7 +1620,7 @@ def home():
         "@context": "https://schema.org", "@type": "WebSite", "name": BIZ["name"],
         "url": BIZ["domain"] + "/",
     }]
-    return assemble("Excel Pest & Lawn Control | Central Texas Since 1998",
+    return assemble("Pest Control in Buda, TX | Excel Pest Since 1998",
                     desc, canonical, body, schema)
 
 
@@ -2304,6 +2315,7 @@ REDIRECTS = {
     "contact-us": "/contact.html",
     "about-us": "/about.html",
 }
+REDIRECTS.update(LEGACY_DIRECTORY_REDIRECTS)
 
 
 def redirect_stub(target):
