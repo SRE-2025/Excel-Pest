@@ -175,6 +175,46 @@ Its conclusions are leads to verify, not independent evidence of live indexation
 
 ## Change log
 
+- 2026-12-01 follow-up: Google URL Inspection still reported Buda as unknown
+  and mosquito service as discovered but not indexed. Google's smartphone live
+  tests at 09:50 and 09:54 Pacific fetched both successfully, allowed crawling
+  and indexing, and read the correct self-canonicals. Both tests said the page
+  can be indexed. Earlier priority-crawl requests remain pending; no duplicate
+  requests were submitted. Live-test eligibility is not completed indexing.
+- Both pages already have crawlable homepage and internal links, appear in the
+  accepted sitemap, return 200, and have no robots or HTTP-header exclusion.
+  There is no evidence that changing their URLs or adding more generic pages
+  would resolve the pending status. Added a useful contextual Buda link and a
+  descriptive mosquito card link on the homepage, with current service wording.
+- Added fixed lastmod dates for six pages with documented substantive December 1
+  revisions. Dates do not advance when rebuilding or changing shared templates.
+  The sitemap still contains the same 57 canonical pages and no redirect stubs.
+- Search Console's exact Buda fire-ant yard-treatment query points to the
+  existing fire-ant guide and ant service, plus an old alias. Improved these
+  existing pages: service selection and visit preparation on the service page;
+  mound-versus-yard approaches, rain/irrigation, and assessment timing in the
+  guide. Texas A&M AgriLife and EPA sources support the practical advice.
+  Preserved the guide's publication date and recorded its actual revision date.
+  No new article or unsupported service was introduced.
+- Private evidence: `../seo-qa/dec1-followup-search-evidence.json`. Query and page
+  impression totals aggregate differently; do not sum the page rows to recreate
+  query totals or infer that no clicks proves a snippet problem. The existing
+  baseline will be compared with equal periods after Google has recrawled.
+- Root and preview checks pass for 96 HTML files, 57 sitemap pages, internal
+  links, metadata, structured data, service scope and responsive media. The
+  homepage, ant service and guide passed browser checks at 320, 390 and 1440
+  pixels: no overflow or clipped headings, full-card mosquito navigation,
+  correct estimate preselection, article dates, links and loaded images.
+  Tests sent no leads or analytics. Six fixed non-article revision dates and
+  unchanged dates on other pages were independently checked.
+- Next review: inspect the Buda and mosquito Google-index results and selected
+  canonicals, then compare the exact ant queries by landing page. Check the
+  previously repaired old URLs after Google recrawls them. Google says crawling
+  can take days to weeks and repeat requests do not accelerate it:
+  [recrawl guidance](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl).
+  Lastmod is maintained according to
+  [Google's sitemap guidance](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap).
+
 - 2026-12-01: Three parallel reviews covered search opportunities, technical
   faults, and content/conversion. Fetched the active branch before editing;
   no incoming changes conflicted. Improved the homepage's Buda title/heading,

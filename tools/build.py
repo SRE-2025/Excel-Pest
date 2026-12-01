@@ -18,6 +18,7 @@ import os
 import re
 from growth import LIBRARY, library_body, service_support, calendar_html
 from legacy_routes import LEGACY_DIRECTORY_REDIRECTS
+from page_revisions import PAGE_REVISIONS
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
@@ -207,14 +208,15 @@ SERVICES = [
     },
     {
         "slug": "ant-control", "nav": "Ant Control", "icon": "🐜",
-        "h1": "Ant Control in Buda & Central Texas",
-        "title": "Ant Control in Buda & Central Texas | Excel Pest",
-        "desc": "Fire ants, sugar ants and carpenter ants treated at the colony across Buda and Central Texas. Water-based, by licensed technicians. Call (512) 291-5900.",
-        "lead": "From fire-ant mounds in the yard to sugar ants marching across the kitchen counter, ants are the most common call we get in Central Texas. Killing the trail you can see does nothing — the colony just sends more. We treat the source.",
+        "h1": "Ant & Fire Ant Control in Buda, TX",
+        "title": "Ant & Fire Ant Control in Buda, TX | Excel Pest",
+        "desc": "Ant control for Buda homes and yards, including fire ants and indoor ant trails. Learn what to expect and request a property-specific estimate from Excel Pest.",
+        "lead": "Excel Pest provides ant control for homes and yards in Buda and Central Texas, including fire ants, sugar ants and carpenter ants. Tell us whether you are seeing outdoor mounds, indoor trails or both, and describe any treatment already used.",
         "treats": ["Fire ants", "Sugar / odorous ants", "Carpenter ants", "Acrobat & pharaoh ants", "Mounds in the yard"],
         "sections": [
-            ("Why the ants keep coming back", "<p>Spraying a visible trail kills a few foragers while the colony — often thousands strong and hidden in a wall, slab or yard mound — keeps producing more. We use baits and non-repellent products the ants carry back to the nest, so the colony collapses instead of just relocating.</p>"),
-            ("Fire ants and Central Texas yards", "<p>Fire ants are their own problem here — painful, fast-spreading, and a hazard for kids and pets. We treat mounds directly and set up a yard program that keeps them from re-establishing through the warm months.</p>"),
+            ("Fire ant treatment for Buda yards", '<p>Mounds beside a patio, play area or walkway create different concerns from activity in a seldom-used part of the yard. Describe the affected locations and the outdoor spaces your household needs to use.</p><p>Treatment options can include individual mounds or a broader yard plan. Texas A&amp;M AgriLife describes a two-step approach using broadcast bait followed by treatment of problem mounds when appropriate. The choice depends on the property and the extent of activity.</p><p>Ask which areas the estimate covers, when results should be assessed and what follow-up is included. Our <a href="/insights/fire-ants-central-texas-yard.html">fire-ant yard guide</a> explains treatment choices and timing, with links to AgriLife guidance.</p>'),
+            ("Ant trails inside the house", '<p>Identifying the ant and locating its nesting or entry area help determine the approach. Spraying visible foragers alone may leave the colony unaffected. Tell the technician where trails appear, whether they return after cleaning and which products you have already tried.</p><p>Seal stored food, clean spills and address accessible water leaks. Keep a record of activity around sinks, windows, doors and pet-feeding areas to help explain the problem.</p>'),
+            ("Preparing for an ant-control visit", '<p>Mention pets, children\'s play equipment, vegetable beds and irrigation around the affected areas. Ask for the product name and preparation, watering and re-entry instructions. Follow the product label and the technician\'s instructions for the treatment selected. The <a href="https://www.epa.gov/safepestcontrol/dos-and-donts-pest-control">EPA\'s pest-control guidance</a> explains prevention and questions to ask about pesticide use.</p>'),
         ],
         "related": ["cockroach-control", "cricket-control", "pest-control"],
     },
@@ -321,9 +323,9 @@ SERVICE_FAQS = {
         ("Do I need removal too?", "Usually yes — clear the rodents inside first with <a href=\"/services/rodent-removal.html\">rodent removal</a>, then seal so no more get in."),
     ],
     "ant-control": [
-        ("Do you treat fire ants in the yard?", "Yes — direct mound treatment plus a broadcast yard program to stop them re-establishing through the warm months."),
-        ("Why not just use store-bought ant spray?", "Store sprays kill the foragers you see but rarely reach the colony, so the ants return. We use colony-level baits and non-repellents that collapse the nest."),
-        ("What about my pets with ant treatment?", "Water-based products, placed where pets can't reach. We'll walk you through anything to know at the visit."),
+        ("Do you treat fire ants in Buda yards?", "Yes. Excel provides fire-ant control in Buda and Central Texas. Describe the mound locations and affected areas so the office can discuss the next step. Ask whether the estimate covers individual mounds, a broader yard area and follow-up."),
+        ("When should I check the results of fire-ant treatment?", 'Agree on an assessment date with the technician. Baits and other treatments act at different speeds, and new colonies can move into treated areas. Ask what monitoring or follow-up is included. Our <a href="/insights/fire-ants-central-texas-yard.html">fire-ant treatment guide</a> explains what to record.'),
+        ("What should I do about pets and children before ant treatment?", "Tell the technician where pets and children use the property. Ask about preparation and when those areas can be used again. Follow the instructions for the actual product and application; do not assume one waiting period applies to every treatment."),
     ],
     "cockroach-control": [
         ("How long does it take to get rid of roaches?", "Most homes see a sharp drop within the first couple of weeks as the breeding sites are knocked out; heavy infestations may need a follow-up. We set up prevention so they stay gone."),
@@ -1438,7 +1440,7 @@ CORE_BLURB = {
     "rodent-exclusion": "Trap the rats and mice, then seal the entry points so they can't come back.",
     "wildlife-live-trapping": "Humane removal of raccoons, squirrels and possums — then we close the way in.",
     "scorpion-control": "Harborage treatment and exclusion for the striped bark scorpions that thrive in Hill Country limestone.",
-    "mosquito-misting": "Treat the breeding sites and install misting systems that keep the backyard usable all season.",
+    "mosquito-misting": "Compare seasonal mosquito control and misting system installation, including what to ask about coverage and upkeep.",
 }
 
 
@@ -1459,9 +1461,10 @@ def home():
           <div class="svc-card__ic">{icon}</div>
           <h3>{name}</h3>
           <p>{blurb}</p>
-          <a class="card__link" href="/services/{slug}.html">Explore service <span aria-hidden="true">&rarr;</span></a>
+          <a class="card__link" href="/services/{slug}.html">{link_label} <span aria-hidden="true">&rarr;</span></a>
         </article>""".format(image=service_image(slug, card=True), icon=CORE_ICONS[slug], name=core_names[slug], slug=slug,
-                             blurb=html.escape(CORE_BLURB[slug]))
+                             blurb=html.escape(CORE_BLURB[slug]),
+                             link_label="Mosquito control &amp; misting" if slug == "mosquito-misting" else "Explore service")
         for slug in CORE_HOME)
     city_links = " · ".join('<a href="/locations/%s.html">%s</a>' % (LOCATION_BY_SLUG[s]["slug"], html.escape(LOCATION_BY_SLUG[s]["city"])) for s in PRIORITY_CITIES)
     spotlight = """
@@ -1602,6 +1605,8 @@ def home():
       <h2>Serving 27 cities across the corridor</h2>
       <p class="lead" style="max-width:720px;margin:0 auto 18px;">From South Austin through Hays County and into
          the Hill Country:</p>
+      <p>Based in Buda? Our <a href="/locations/buda.html">Buda pest control guide</a>
+         explains the available services and what to include when requesting an estimate.</p>
       <p style="font-size:1.02rem;line-height:2;">{city_links}</p>
       <a class="btn btn--outline" href="/service-area.html">See all 27 cities &rarr;</a>
     </div>
@@ -2256,10 +2261,11 @@ def insights_index(articles):
 # --------------------------------------------------------------------------
 
 def build_sitemap(urls):
-    # Rebuilding is not a content revision. Use known article dates and omit
-    # lastmod elsewhere rather than claiming every page changed on each deploy.
-    modified = {BIZ["domain"] + "/insights/" + a["slug"] + ".html": a.get("updated", a["date"])
-                for a in load_articles()}
+    # Rebuilding is not a content revision. Use fixed, documented page dates
+    # and article revision dates; omit lastmod for pages with no known date.
+    modified = {BIZ["domain"] + path: date for path, date in PAGE_REVISIONS.items()}
+    modified.update({BIZ["domain"] + "/insights/" + a["slug"] + ".html": a.get("updated", a["date"])
+                     for a in load_articles()})
     rows = "\n".join(
         "  <url><loc>%s</loc>%s</url>" % (u, "<lastmod>%s</lastmod>" % modified[u] if u in modified else "")
         for u, cf, pr in urls
