@@ -207,6 +207,13 @@ Its conclusions are leads to verify, not independent evidence of live indexation
   correct estimate preselection, article dates, links and loaded images.
   Tests sent no leads or analytics. Six fixed non-article revision dates and
   unchanged dates on other pages were independently checked.
+- Published follow-up in `5318075`; the preview deployment succeeded. All six
+  changed production files match the tested build. The homepage, ant service
+  and guide also passed live preview checks, including project-prefixed links.
+  Google confirmed that both ant pages are indexed, and accepted a fresh crawl
+  request for the revised ant service. The guide's request could not be confirmed
+  after the browser connection failed, so do not record it as accepted. Its
+  revised date is present in the already-submitted sitemap.
 - Next review: inspect the Buda and mosquito Google-index results and selected
   canonicals, then compare the exact ant queries by landing page. Check the
   previously repaired old URLs after Google recrawls them. Google says crawling
