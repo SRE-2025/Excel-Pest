@@ -208,8 +208,19 @@ Its conclusions are leads to verify, not independent evidence of live indexation
   images. Contact-event and simulated-form checks pass without sending leads
   or analytics. Browser QA passed six changed routes at 320, 390 and 1440 pixels,
   including expanded-menu scrolling and Contact navigation on both phone sizes.
-- Next: compare equal Search Console periods and map Buda/ant/scorpion queries
-  to landing pages. Review discovered/crawled exclusions individually, and
+- Published in `f997b7e`; preview workflow completed successfully. All 107 live
+  checks passed: 57 canonical sitemap URLs, 28 production legacy-path variants,
+  14 preview redirect paths, seven changed production files matching local output,
+  and the preview homepage. The production mosquito image also loaded and rendered
+  correctly at 390 and 1440 pixels with analytics blocked during QA.
+- Compared November 2–29 against October 5–November 1 in Search Console; the
+  private baseline records both periods. After deployment, URL Inspection showed
+  the homepage indexed, mosquito service discovered but not indexed, and the Buda
+  location URL unknown to Google. Google accepted indexing requests for all three
+  after testing the live URLs. This is queue acceptance, not proof of indexing
+  or a ranking change. Check the two missing pages on the next review.
+- Next: map Buda/ant/scorpion queries to landing pages and review the change in
+  impressions and clicks using the private comparison. Review discovered/crawled exclusions individually, and
   repair only legacy URLs with a meaningful equivalent. Keep intentional
   redirects, noindex pages and canonical alternatives out of error totals.
   GA4 event receipt, Business Profile administration and booked jobs remain
