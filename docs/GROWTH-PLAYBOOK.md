@@ -193,8 +193,12 @@ Its conclusions are leads to verify, not independent evidence of live indexation
   and mosquito journeys with JavaScript disabled. No horizontal overflow was
   found on the destinations. Tests blocked third-party analytics and submitted
   no inquiries. Existing service content and sitemap dates are unchanged.
-- Next: verify all ten repairs on production and preview after deployment.
-  Then review Search Console after recrawling for the old addresses and the
+- Published in `259bb9f`. Production and preview each passed all ten redirect
+  response checks, twenty mobile/desktop journeys and two JavaScript-disabled
+  journeys. An invented missing route still returns a genuine 404 on each host.
+  Deployment was verified through the actual public pages; the GitHub workflow
+  API did not return a run for this commit during verification.
+- Next: review Search Console after recrawling for the old addresses and the
   pending Buda/mosquito pages. No ranking or conversion gain is measured yet.
   Private verification files are in `../seo-qa/dec2-*-results.json`.
 
