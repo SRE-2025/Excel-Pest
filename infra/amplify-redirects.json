@@ -335,6 +335,26 @@
     "status": "301"
   },
   {
+    "source": "/flea-control",
+    "target": "/services/flea-tick-control.html",
+    "status": "301"
+  },
+  {
+    "source": "/flea-control/",
+    "target": "/services/flea-tick-control.html",
+    "status": "301"
+  },
+  {
+    "source": "/tick-control",
+    "target": "/services/flea-tick-control.html",
+    "status": "301"
+  },
+  {
+    "source": "/tick-control/",
+    "target": "/services/flea-tick-control.html",
+    "status": "301"
+  },
+  {
     "source": "/landscaping/<*>",
     "target": "/services/lawn-pest-control.html",
     "status": "301"

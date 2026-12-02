@@ -1,6 +1,6 @@
 # Excel Pest: qualified-traffic growth plan
 
-Updated 2026-12-01. Owner: Jason / Excel office. Implementation: Codex.
+Updated 2026-12-02. Owner: Jason / Excel office. Implementation: Codex.
 
 ## Scope and success criteria
 
@@ -174,6 +174,29 @@ Its conclusions are leads to verify, not independent evidence of live indexation
   not proven by a file in the repo.
 
 ## Change log
+
+- 2026-12-02: Direct production checks found ten old pest-service addresses
+  returning 404 when ending in `/`: ant-control, scorpion-control, flea-control,
+  tick-control, rodent-control, wildlife-live-trapping, general-pest-control,
+  pest-control, mosquito-misting-systems and mosquito-control. Their existing
+  `.html` aliases did not cover these paths. The December 1 Search Console
+  evidence includes the old slashless ant address; this does not establish
+  visits or lost leads on the slash-ending variants.
+- Added directory landing files using the existing immediate refresh, browser
+  redirect, canonical and visible fallback link to each matching current
+  service. Added the missing flea/tick exact rules to the prepared Amplify
+  configuration. Those configuration entries are not active hosting changes;
+  the deployed repair uses HTML/browser redirects, not HTTP 301 responses.
+- Root and preview builds pass the existing checks for 106 HTML files and 57
+  canonical sitemap pages. All ten preview destinations retain `/Excel-Pest`.
+  Local browser checks passed all ten journeys at 390px and 1440px, plus ant
+  and mosquito journeys with JavaScript disabled. No horizontal overflow was
+  found on the destinations. Tests blocked third-party analytics and submitted
+  no inquiries. Existing service content and sitemap dates are unchanged.
+- Next: verify all ten repairs on production and preview after deployment.
+  Then review Search Console after recrawling for the old addresses and the
+  pending Buda/mosquito pages. No ranking or conversion gain is measured yet.
+  Private verification files are in `../seo-qa/dec2-*-results.json`.
 
 - 2026-12-01 follow-up: Google URL Inspection still reported Buda as unknown
   and mosquito service as discovered but not indexed. Google's smartphone live
