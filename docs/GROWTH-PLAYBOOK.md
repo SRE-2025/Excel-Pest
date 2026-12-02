@@ -175,6 +175,36 @@ Its conclusions are leads to verify, not independent evidence of live indexation
 
 ## Change log
 
+- 2026-12-02 indexing/content follow-up: Search Console now confirms the Buda
+  location page is indexed. Its last crawl is December 1; fetch and indexing
+  are allowed, and Google's selected canonical is the inspected Buda URL.
+  The mosquito service is still unindexed, now reported as unknown to Google.
+  Its December 2 smartphone live test fetched successfully, allowed indexing
+  and read the correct self-canonical. The December 1 request was already
+  accepted; no duplicate request was submitted. Live eligibility is not indexing.
+- Google's overview flagged fewer impressions for the existing scorpion
+  prevention guide. The compared weekly report actually shows improved average
+  position, so do not describe the impression decrease as a proven ranking loss.
+  Relevant queries include keeping scorpions out of a house and scorpion control
+  in Austin. The short comparison does not establish the cause of the change.
+  Private evidence: `../seo-qa/dec2-index-and-scorpion-evidence.json`.
+- Improved that existing guide with a direct quick answer, four prevention
+  steps, a sighting record, limits of treatment alone, practical questions for
+  an inspection and a service-selected estimate link. Added Texas A&M AgriLife,
+  Arizona Extension and UC IPM references; regional species descriptions are
+  not treated as interchangeable. Removed unsupported superlatives, guaranteed
+  outcomes and the article's medical-risk reassurance. Preserved the URL and
+  September 5 publication date; updated its visible revision date, Article
+  dateModified and sitemap lastmod to December 2. No duplicate article added.
+- Root/preview checks pass for 106 HTML files, 57 sitemap pages, responsive
+  media and simulated conversion events. Browser checks at 320, 390 and 1440px
+  verified readable quick-answer layout, headings, dates/schema, all three FAQs,
+  source links and the estimate's correct General Pest Control selection.
+  No inquiries or analytics were sent. Only this guide's sitemap date changed.
+- Next: verify publication, then measure this guide's queries over comparable
+  periods after recrawling. Recheck mosquito indexing on the next review;
+  Buda's indexing milestone is complete. Ranking and lead gains are unmeasured.
+
 - 2026-12-02: Direct production checks found ten old pest-service addresses
   returning 404 when ending in `/`: ant-control, scorpion-control, flea-control,
   tick-control, rodent-control, wildlife-live-trapping, general-pest-control,
