@@ -201,8 +201,13 @@ Its conclusions are leads to verify, not independent evidence of live indexation
   verified readable quick-answer layout, headings, dates/schema, all three FAQs,
   source links and the estimate's correct General Pest Control selection.
   No inquiries or analytics were sent. Only this guide's sitemap date changed.
-- Next: verify publication, then measure this guide's queries over comparable
-  periods after recrawling. Recheck mosquito indexing on the next review;
+- Published in `38b2fd6`. The production guide, guide index and sitemap match
+  the tested build. Production and preview browser checks passed at all three
+  widths. Google confirms the guide is indexed and accepted a fresh crawl
+  request for the revised page into its priority queue. That acceptance does
+  not establish that Google has processed the new content.
+- Next: measure this guide's queries over comparable periods after recrawling.
+  Recheck mosquito indexing on the next review;
   Buda's indexing milestone is complete. Ranking and lead gains are unmeasured.
 
 - 2026-12-02: Direct production checks found ten old pest-service addresses
