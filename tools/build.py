@@ -1236,7 +1236,7 @@ def services_hub():
         return """        <article class="card card--link dir-card">
           <h3>{name}</h3>
           <p>{blurb}</p>
-          <a class="card__link" href="/services/{slug}.html">Learn more &rarr;</a>
+          <a class="card__link" href="/services/{slug}.html">{name} details &rarr;</a>
         </article>""".format(name=html.escape(s["nav"]), slug=s["slug"],
                              blurb=html.escape(first_sentence(s["lead"])))
     groups_html = ""
@@ -1250,6 +1250,7 @@ def services_hub():
     body = page_hero("Our Services", "One local crew for pests, rodents, wildlife and lawn insects across Central Texas.", crumbs) + """
   <section class="section">
     <div class="container">{groups}
+      <p style="margin-top:32px;">Before you book, read our <a href="/faq.html">answers about estimates, service areas and pest treatments around pets</a>.</p>
       <div style="margin-top:32px;">{cross}</div>
     </div>
   </section>""".format(groups=groups_html, cross=crosslink_block())

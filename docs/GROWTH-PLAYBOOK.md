@@ -1,6 +1,6 @@
 # Excel Pest: qualified-traffic growth plan
 
-Updated 2026-12-02. Owner: Jason / Excel office. Implementation: Codex.
+Updated 2026-12-07. Owner: Jason / Excel office. Implementation: Codex.
 
 ## Scope and success criteria
 
@@ -174,6 +174,19 @@ Its conclusions are leads to verify, not independent evidence of live indexation
   not proven by a file in the repo.
 
 ## Change log
+
+- December 7. Matched all 57 sitemap URLs to the submitted-page report and
+  inspected each pending URL in Search Console. Google accepted priority crawl
+  requests for Contact, FAQ, Pest Guides, Del Valle, Driftwood, Kyle, Manchaca,
+  San Marcos and wildlife. Mosquito service has an accepted December 1 request.
+  At the next weekly check, compare these ten individual decisions with today's
+  private coverage inventory. Revisit content or technical causes if Google
+  reports a different reason for exclusion.
+- All 57 live pages returned 200, allowed indexing, identified their own main
+  address and were reachable from the homepage in at most two clicks. The FAQ
+  lacked a link inside the main content of other pages. Added an estimate and
+  treatment FAQ link and descriptive service links to the Services directory.
+  The search and website analytics comparison is kept outside the public repo.
 
 - 2026-12-02 indexing/content follow-up: Search Console now confirms the Buda
   location page is indexed. Its last crawl is December 1; fetch and indexing
