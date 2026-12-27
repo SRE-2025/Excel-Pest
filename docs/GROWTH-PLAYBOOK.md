@@ -1,6 +1,6 @@
 # Excel Pest: qualified-traffic growth plan
 
-Updated 2026-12-07. Owner: Jason / Excel office. Implementation: Codex.
+Updated 2026-12-27. Owner: Spencer / Excel office. Implementation: Codex.
 
 ## Scope and success criteria
 
@@ -174,6 +174,14 @@ Its conclusions are leads to verify, not independent evidence of live indexation
   not proven by a file in the repo.
 
 ## Change log
+
+- December 27. Updated the Buda guide to explain rat and mouse removal and
+  exclusion and link directly to the estimate form with Rodents & Wildlife
+  selected. The December 20–26 search report showed an early signal for
+  rodent control in Buda. At the next review, check which page appears for
+  that query and compare clicks over complete weeks. Check the ten pending
+  URLs in Search Console, starting with mosquito service. Reconcile form
+  acceptances with office records before counting qualified inquiries.
 
 - December 7. Matched all 57 sitemap URLs to the submitted-page report and
   inspected each pending URL in Search Console. Google accepted priority crawl
